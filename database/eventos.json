@@ -1,0 +1,92 @@
+{
+  "2025-09-01": [
+    {
+      "id": 1,
+      "nome": "Show de Rock com Banda XYZ",
+      "local": "Clube Municipal",
+      "hora": "20:00h",
+      "categoria": "Música",
+      "imagem": "https://via.placeholder.com/600x250/0052cc/ffffff?text=Show+Rock",
+      "descricao": "Uma noite inesquecível com os maiores sucessos do rock nacional e internacional. A Banda XYZ promete um show vibrante e cheio de energia.",
+      "linkIngresso": "#"
+    },
+    {
+      "id": 2,
+      "nome": "Feira de Artesanato Local",
+      "local": "Praça Central",
+      "hora": "10:00h",
+      "categoria": "Arte",
+      "imagem": "https://via.placeholder.com/600x250/ffc107/000000?text=Artesanato",
+      "descricao": "Venha prestigiar o trabalho dos artesãos da nossa cidade. Peças únicas, comida boa e música ao vivo durante todo o dia.",
+      "linkIngresso": "#"
+    },
+    {
+      "id": 3,
+      "nome": "Cinema ao ar livre: \"Filme Clássico\"",
+      "local": "Parque da Cidade",
+      "hora": "19:30h",
+      "categoria": "Cinema",
+      "imagem": "https://via.placeholder.com/600x250/0f1a2b/ffffff?text=Cinema",
+      "descricao": "Traga sua cadeira e sua pipoca para uma sessão de cinema sob as estrelas. Exibição do filme clássico \"A Felicidade Não Se Compra\". Evento gratuito.",
+      "linkIngresso": "#"
+    }
+  ],
+  "2025-09-02": [
+    {
+      "id": 5,
+      "nome": "Aulão de Yoga no Parque",
+      "local": "Jardins do Horto Florestal",
+      "hora": "08:00h",
+      "categoria": "Bem-estar",
+      "imagem": "https://via.placeholder.com/600x250/0052cc/ffffff?text=Yoga",
+      "descricao": "Comece o dia renovando suas energias com um aulão de Hatha Yoga para todos os níveis. Traga seu tapete!",
+      "linkIngresso": "#"
+    }
+  ],
+  "2025-09-06": [
+    {
+      "id": 11,
+      "nome": "Festival Gastronômico",
+      "local": "Ilha São João",
+      "hora": "12:00h",
+      "categoria": "Gastronomia",
+      "imagem": "https://via.placeholder.com/600x250/0f1a2b/ffffff?text=Festival",
+      "descricao": "O maior festival gastronômico da região está de volta! Chefs renomados, food trucks e muita música boa. Ingressos à venda.",
+      "linkIngresso": "#"
+    },
+    {
+      "id": 15,
+      "nome": "Batalha de Rima VR",
+      "local": "Pista de Skate",
+      "hora": "18:00h",
+      "categoria": "Cultura Urbana",
+      "imagem": "https://via.placeholder.com/600x250/0f1a2b/ffffff?text=Batalha+Rima",
+      "descricao": "As melhores rimas e os MCs mais talentosos da cidade se enfrentam em uma batalha épica. Inscrições abertas no local.",
+      "linkIngresso": "#"
+    }
+  ],
+  "2025-09-03": [
+    {
+      "id": 1756813312434,
+      "nome": "choppada",
+      "local": "cervejaria 123",
+      "hora": "19:00",
+      "categoria": "Gastronomia",
+      "imagem": "https://via.placeholder.com/600x250/333333/ffffff?text=Novo+Evento",
+      "descricao": "open bar",
+      "linkIngresso": "#"
+    }
+  ],
+  "2025-09-04": [
+    {
+      "id": 1756817632308,
+      "nome": "passeio do bordel",
+      "local": "nova capri",
+      "hora": "23:00",
+      "categoria": "Bem-estar",
+      "imagem": "/uploads/imagem-1756817632299-878781845.png",
+      "descricao": "show ao vivo",
+      "linkIngresso": "#"
+    }
+  ]
+}

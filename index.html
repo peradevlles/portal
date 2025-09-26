@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FENDA URBANA VOLTA REDONDA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="cabecalho-principal" role="banner">
+        <div class="logo" id="logo-header" style="cursor: pointer;">
+            <img src="assets/images/circled logo.jpg" alt="Logo do Portal de Eventos">
+            <h1>FENDA URBANA VOLTA REDONDA</h1>
+        </div>
+        <nav id="menu-principal" class="menu-principal" role="navigation">
+            </nav>
+    </header>
+
+    <div class="container-principal">
+        <aside class="propaganda-lateral">
+            <div class="quadro-propaganda"><p>Publicidade</p></div>
+            <div class="quadro-propaganda"><p>Publicidade</p></div>
+        </aside>
+
+        <main class="conteudo-central">
+            <div id="view-principal">
+                <section class="secao-datas">
+                    <h2>Eventos por Data</h2>
+                    <div class="carrossel-navegacao">
+                        <button id="prevDate" class="btn-nav">&lt;</button>
+                        <div class="carrossel-datas"></div>
+                        <button id="nextDate" class="btn-nav">&gt;</button>
+                        <button id="btnAbrirCalendario" class="btn-calendario">📅</button>
+                    </div>
+                </section>
+                <section class="secao-filtros">
+                    <button class="btn-filtro active" data-categoria="Todos">Todos</button>
+                    <button class="btn-filtro" data-categoria="Música">Música</button>
+                    <button class="btn-filtro" data-categoria="Arte">Arte</button>
+                    <button class="btn-filtro" data-categoria="Gastronomia">Gastronomia</button>
+                    <button class="btn-filtro" data-categoria="Cultura Urbana">Cultura Urbana</button>
+                </section>
+                <section class="secao-eventos">
+                    <h3>Eventos para a data selecionada</h3>
+                    <div class="grid-eventos"></div>
+                </section>
+            </div>
+
+            <div id="view-meus-eventos" class="hidden">
+                <h2>Meus Eventos Divulgados</h2>
+                <p>Aqui você pode gerenciar os eventos que você cadastrou.</p>
+                <div id="lista-meus-eventos">
+                    </div>
+            </div>
+        </main>
+        
+        <aside class="propaganda-lateral">
+            <div class="quadro-propaganda"><p>Publicidade</p></div>
+            <div class="quadro-propaganda"><p>Publicidade</p></div>
+        </aside>
+    </div>
+
+    <footer class="rodape" role="contentinfo">
+        <p>Desenvolvido por Rodrigo Peradelles</p>
+        <div class="links-rodape">
+            <a href="https://github.com/peradevlles" target="_blank">Meu GitHub</a>
+            <a href="mailto:peradevlles@gmail.com">Contate-me</a>
+        </div>
+    </footer>
+
+    <div id="modalCalendario" class="modal">
+        <div class="modal-conteudo">
+            <span class="fechar-modal">&times;</span>
+            <div id="calendario-componente"></div>
+        </div>
+    </div>
+
+    <div id="modalEvento" class="modal">
+        <div class="modal-conteudo modal-evento-conteudo">
+            <span class="fechar-modal">&times;</span>
+            <div id="detalhes-evento-corpo"></div>
+        </div>
+    </div>
+
+    <div id="modalSugerirEvento" class="modal">
+        <div class="modal-conteudo modal-form-conteudo">
+            <span class="fechar-modal">&times;</span>
+            <h2>Divulgue seu Evento</h2>
+            <p>Preencha o formulário abaixo para sugerir um evento para o nosso portal.</p>
+            <form id="formSugerirEvento" novalidate>
+                <div class="form-grupo">
+                    <label for="form-nome">Nome do Evento*</label>
+                    <input type="text" id="form-nome" name="nome" required>
+                </div>
+                <div class="form-grupo">
+                    <label for="form-local">Local*</label>
+                    <input type="text" id="form-local" name="local" required>
+                </div>
+                <div class="form-grupo-split">
+                    <div class="form-grupo">
+                        <label for="form-data">Data*</label>
+                        <input type="date" id="form-data" name="data" required>
+                    </div>
+                    <div class="form-grupo">
+                        <label for="form-hora">Hora*</label>
+                        <input type="time" id="form-hora" name="hora" required>
+                    </div>
+                </div>
+                <div class="form-grupo">
+                    <label for="form-categoria">Categoria*</label>
+                    <select id="form-categoria" name="categoria" required>
+                        <option value="" disabled selected>Selecione uma categoria</option>
+                        <option value="Música">Música</option>
+                        <option value="Arte">Arte</option>
+                        <option value="Gastronomia">Gastronomia</option>
+                        <option value="Cultura Urbana">Cultura Urbana</option>
+                        <option value="Bem-estar">Bem-estar</option>
+                        <option value="Cinema">Cinema</option>
+                        <option value="Outro">Outro</option>
+                    </select>
+                </div>
+                <div class="form-grupo">
+                    <label for="form-descricao">Descrição*</label>
+                    <textarea id="form-descricao" name="descricao" rows="4" required></textarea>
+                </div>
+                
+                <div class="form-grupo">
+                    <label for="form-linkIngresso">Link para Ingressos (Opcional)</label>
+                    <input type="url" id="form-linkIngresso" name="linkIngresso" placeholder="https://exemplo.com/ingressos">
+                </div>
+                
+                <div class="form-grupo">
+                    <label for="form-imagem">Flyer / Imagem do Evento</label>
+                    <input type="file" id="form-imagem" name="imagem" accept="image/*">
+                </div>
+                <div class="form-acoes">
+                    <button type="submit" class="botao-enviar">Enviar Sugestão</button>
+                </div>
+                <div id="form-feedback-sugestao" class="form-feedback"></div>
+            </form>
+        </div>
+    </div>
+
+    <div id="modalLogin" class="modal">
+        <div class="modal-conteudo modal-auth-conteudo">
+            <span class="fechar-modal">&times;</span>
+            <form id="formLogin" class="form-auth" novalidate>
+                <h2>Entrar no Portal</h2>
+                <div class="form-grupo">
+                    <label for="login-email">E-mail</label>
+                    <input type="email" id="login-email" name="email" required>
+                </div>
+                <div class="form-grupo">
+                    <label for="login-senha">Senha</label>
+                    <input type="password" id="login-senha" name="senha" required>
+                </div>
+                <div class="form-acoes">
+                    <button type="submit" class="botao-enviar">Entrar</button>
+                </div>
+                <div id="form-feedback-login" class="form-feedback"></div>
+                <p class="link-alternativo">Não tem uma conta? <a id="linkParaCadastro">Cadastre-se</a></p>
+            </form>
+        </div>
+    </div>
+
+    <div id="modalCadastro" class="modal">
+        <div class="modal-conteudo modal-auth-conteudo">
+            <span class="fechar-modal">&times;</span>
+            <form id="formCadastro" class="form-auth" novalidate>
+                <h2>Crie sua Conta</h2>
+                <div class="form-grupo">
+                    <label for="cadastro-nome">Nome Completo*</label>
+                    <input type="text" id="cadastro-nome" name="nome" required>
+                </div>
+                <div class="form-grupo">
+                    <label for="cadastro-email">E-mail*</label>
+                    <input type="email" id="cadastro-email" name="email" required>
+                </div>
+                 <div class="form-grupo">
+                    <label for="cadastro-doc">CPF ou CNPJ*</label>
+                    <input type="text" id="cadastro-doc" name="doc" required>
+                </div>
+                <div class="form-grupo">
+                    <label for="cadastro-senha">Senha*</label>
+                    <input type="password" id="cadastro-senha" name="senha" required>
+                </div>
+                <div class="form-acoes">
+                    <button type="submit" class="botao-enviar">Registrar</button>
+                </div>
+                <div id="form-feedback-cadastro" class="form-feedback"></div>
+                <p class="link-alternativo">Já tem uma conta? <a id="linkParaLogin">Faça o login</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
